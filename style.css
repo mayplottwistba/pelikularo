@@ -107,7 +107,7 @@ body {
 /* GAME CARDS */
 
 .game-card {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: .8 / .8;
     padding: 22px;
     display: flex;
     flex-direction: column;
