@@ -1,0 +1,218 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #171717;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.landing {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* LEFT PANE */
+
+.welcome-pane {
+    padding: 55px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+.brand {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.welcome-content {
+    max-width: 500px;
+    margin: 65px auto;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #999;
+}
+
+.welcome-content h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    letter-spacing: -5px;
+    font-weight: 900;
+    margin: 20px 0 30px;
+}
+
+.welcome-content p {
+    font-size: 14px;
+    line-height: 1.85;
+    color: #777;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.welcome-content strong {
+    color: #333;
+}
+
+.welcome-footer {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #aaa;
+    font-weight: 700;
+}
+
+/* RIGHT PANE */
+
+.games-pane {
+    background: #f8f8f6;
+    min-height: 100vh;
+    padding: 55px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.games-heading,
+.games-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    color: #999;
+}
+
+.games-heading {
+    margin-bottom: 25px;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* GAME CARDS */
+
+.game-card {
+    aspect-ratio: 1 / 1;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    color: #171717;
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.connections {
+    background: #D9FF45;
+}
+
+.peliwhola {
+    background: #FF65B5;
+}
+
+.game-number {
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.game-info h2 {
+    font-size: clamp(19px, 2.5vw, 30px);
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    margin-bottom: 8px;
+}
+
+.game-info p {
+    font-size: 11px;
+    line-height: 1.5;
+    max-width: 180px;
+}
+
+.game-arrow {
+    position: absolute;
+    top: 17px;
+    right: 20px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.games-bottom {
+    margin-top: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .landing {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-pane {
+        min-height: auto;
+        padding: 35px 7%;
+    }
+
+    .welcome-content {
+        margin: 75px auto;
+    }
+
+    .welcome-footer {
+        margin-top: 15px;
+    }
+
+    .games-pane {
+        min-height: auto;
+        padding: 45px 7%;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-content h1 {
+        font-size: 52px;
+    }
+
+    .games-grid {
+        gap: 10px;
+    }
+
+    .game-card {
+        padding: 15px;
+    }
+
+    .game-info h2 {
+        font-size: 19px;
+    }
+
+    .game-info p {
+        font-size: 10px;
+    }
+
+    .games-heading,
+    .games-bottom {
+        font-size: 8px;
+    }
+}
